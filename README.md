@@ -7,7 +7,7 @@ A Codex adaptation of [Matt Pocock's grilling skill](https://github.com/mattpoco
 Send this prompt in Codex.
 
 ```text
-$skill-installer Install the skill from https://github.com/SBTMR/grilling-for-codex/tree/main/skills/grilling
+$skill-installer Install the skill from https://github.com/SBTMR/grilling-for-codex/tree/main/skills/grilling using the Git method.
 ```
 
 Turn on Plan mode, then invoke the skill with your idea.
